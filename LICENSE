@@ -1,0 +1,54 @@
+Copyright © 2026 StudioPieters. Alle rechten voorbehouden.
+
+Deze software, inclusief de broncode, de gecompileerde bestanden, de
+vormgeving, het icoon en de documentatie (samen "de Software"), is eigendom
+van StudioPieters.
+
+Privégebruik van de app
+De eindgebruiker mag de Smart Home-app, zoals StudioPieters die beschikbaar
+stelt, voor privédoeleinden op eigen computers installeren en gebruiken.
+
+Met de app gemaakte firmware
+De eindgebruiker mag de firmware die hij of zij zelf met de app heeft gemaakt,
+met de bijbehorende instellingen en updates, voor privédoeleinden op eigen
+apparaten installeren en gebruiken. Daarvoor mag de app de firmware ook op het
+eigen GitHub-account van de gebruiker publiceren.
+
+Niet toegestaan
+Zonder voorafgaande schriftelijke toestemming van StudioPieters is het verder
+niet toegestaan de Software of de gemaakte firmware, geheel of gedeeltelijk:
+
+  1. commercieel te gebruiken, waaronder verkopen, verhuren of tegen betaling
+     installeren, ook van apparaten waarop de firmware staat;
+  2. te kopiëren of te verveelvoudigen, behalve voor zover nodig voor het
+     toegestane gebruik;
+  3. te wijzigen, te vertalen, te ontleden of er afgeleide werken van te maken,
+     voor zover de wet dat niet toch toestaat;
+  4. te verspreiden of in sublicentie te geven.
+
+Er wordt geen andere licentie verleend, ook niet stilzwijgend. De Software
+blijft eigendom van StudioPieters.
+
+Onderdelen van derden
+De Software gebruikt onderdelen van anderen, zoals ESP-IDF, esp-matter,
+esp32-homekit, wolfSSL, cJSON, mDNS, Electron, React en esptool-js. Daarop
+zijn uitsluitend hun eigen licenties van toepassing. Deze licentie beperkt de
+rechten niet die je op grond daarvan hebt.
+
+DE SOFTWARE WORDT GELEVERD "ZOALS ZE IS", ZONDER ENIGE GARANTIE. VOOR ZOVER
+DE WET DAT TOELAAT IS STUDIOPIETERS NIET AANSPRAKELIJK VOOR SCHADE DIE
+VOORTVLOEIT UIT DE SOFTWARE.
+
+--------------------------------------------------------------------------
+
+Copyright © 2026 StudioPieters. All rights reserved.
+
+You may install and use the Smart Home app, as made available by StudioPieters,
+on your own computers for private purposes. You may install and use firmware
+that you made with the app, including its settings and updates, on your own
+devices for private purposes, and let the app publish it to your own GitHub
+account. Without prior written permission it is not allowed to use the software
+or that firmware commercially, to copy it beyond what this use requires, to
+modify or reverse engineer it (unless the law allows it), or to distribute or
+sublicense it. Third-party components remain under their own
+licenses. The software is provided "as is", without warranty of any kind.

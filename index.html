@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self'">
+<title>Smart Home · StudioPieters</title>
+<meta name="description" content="Make your own HomeKit and Matter accessories with an ESP32. No programming.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mut:#6e6e73;--link:#0066cc;--btn:#0071e3;--line:#d2d2d7;--nav:rgba(255,255,255,.8);--shadow:0 30px 60px -20px rgba(0,0,0,.25)}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--alt:#161617;--ink:#f5f5f7;--mut:#a1a1a6;--link:#2997ff;--line:#424245;--nav:rgba(22,22,23,.8);--shadow:0 30px 60px -20px rgba(0,0,0,.8)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+h1,h2,h3{font-weight:600;margin:0;letter-spacing:-.02em;text-wrap:balance}a{color:var(--link);text-decoration:none}
+.w{max-width:980px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;background:var(--nav);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:22px;height:48px;font-size:12px}
+.brand{display:flex;align-items:center;gap:8px;margin-right:auto;font-size:16px;font-weight:600;color:var(--ink)}.brand img{width:24px;height:24px}
+nav .links{display:flex;gap:22px}nav .links a{color:var(--ink)}@media (max-width:640px){nav .links{display:none}}
+.lang{display:flex;border:1px solid var(--line);border-radius:980px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--ink);font:inherit;padding:3px 10px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+header{text-align:center;padding-top:64px}header h1{font-size:clamp(38px,7vw,72px);line-height:1.06}
+.sub{font-size:clamp(19px,2.6vw,26px);color:var(--mut);max-width:700px;margin:14px auto 24px}
+.button{display:inline-block;background:var(--btn);color:#fff;border-radius:980px;padding:12px 22px}
+header img{background:#f5f5f7;display:block;width:100%;max-width:900px;margin:48px auto 0;border-radius:14px 14px 0 0;border:1px solid var(--line);box-shadow:var(--shadow)}
+section{padding:80px 0}section.alt{background:var(--alt)}section h2{font-size:clamp(30px,5vw,48px);text-align:center;margin-bottom:40px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tile{background:var(--bg);border-radius:24px;padding:28px}.tile h3{font-size:21px;margin-bottom:6px}.tile p{margin:0;color:var(--mut);font-size:16px}
+.narrow{max-width:720px;margin:0 auto}.center{text-align:center;color:var(--mut)}
+ol li{margin:10px 0}details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:18px 0;font-weight:600;font-size:19px}details p{margin:0 0 18px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:12px;color:var(--mut)}footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+</style>
+</head>
+<body id="top">
+<nav aria-label="Main"><div class="w">
+<a class="brand" href="#top"><img src="icon.png" alt="">Smart Home</a>
+<div class="links"><a href="#features" data-nl="Functies">Features</a><a href="#download" data-nl="Downloaden">Download</a><a href="#start" data-nl="Aan de slag">Getting started</a><a href="#faq" data-nl="Vragen">FAQ</a></div>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="nl" aria-pressed="false">NL</button></div>
+</div></nav>
+<main>
+<header><div class="w">
+<h1 data-nl="Maak je eigen slimme huis.">Make your own smart home.</h1>
+<p class="sub" data-nl="HomeKit- en Matter-accessoires met een ESP32. Niet programmeren, klaar in een paar stappen.">HomeKit and Matter accessories with an ESP32. No programming, ready in a few steps.</p>
+<a class="button" href="#download" data-nl="Downloaden">Download</a>
+<img src="app.png" alt="Smart Home: choosing what to make">
+</div></header>
+<section id="features" class="alt"><div class="w"><h2 data-nl="Alles om te beginnen.">Everything to get started.</h2><div class="tiles"><div class="tile"><h3 data-nl="Zes accessoires">Six accessories</h3><p data-nl="Lamp, dimmer, stopcontact, temperatuur en vocht, deur- of raamcontact en beweging.">Light, dimmer, outlet, temperature and humidity, door or window contact, and motion.</p></div><div class="tile"><h3 data-nl="HomeKit en Matter">HomeKit and Matter</h3><p data-nl="Matter via Wi-Fi of Thread, of HomeKit via Wi-Fi. Thread vraagt een Thread Border-router.">Matter over Wi-Fi or Thread, or HomeKit over Wi-Fi. Thread needs a Thread Border Router.</p></div><div class="tile"><h3 data-nl="Niet programmeren">No programming</h3><p data-nl="Kiezen, op Flash module klikken en de QR-code scannen. De firmware is kant-en-klaar.">Choose, click Flash module and scan the QR code. The firmware is ready made.</p></div><div class="tile"><h3 data-nl="Je eigen label">Your own label</h3><p data-nl="Elk accessoire krijgt een eigen koppelcode en een QR-label om te printen.">Every accessory gets its own setup code and a printable QR label.</p></div><div class="tile"><h3 data-nl="Bijwerken zonder kabel">Updates without a cable</h3><p data-nl="Naar keuze: zet ondertekende updates op je eigen GitHub-account. Je accessoire haalt ze op.">Optional: publish signed updates to your own GitHub account. Your accessory fetches them.</p></div><div class="tile"><h3 data-nl="Van jou blijft van jou">Yours stays yours</h3><p data-nl="Je wifi-wachtwoord en koppelcodes gaan nooit naar GitHub.">No Wi-Fi password or setup code ever goes to GitHub.</p></div></div></div></section>
+<section id="download"><div class="w narrow center"><h2 data-nl="Downloaden">Download</h2>
+<p><a class="button" href="https://github.com/AchimPieters/SmartHome-releases/releases/latest/download/Smart-Home-arm64.dmg" data-nl="Mac met Apple-chip">Mac with Apple chip</a> <a class="button" href="https://github.com/AchimPieters/SmartHome-releases/releases/latest/download/Smart-Home-x64.dmg" data-nl="Mac met Intel">Mac with Intel</a></p>
+<p data-nl="Experimentele versie. Windows volgt later.">Experimental version. Windows follows later.</p>
+<h3 data-nl="De eerste keer openen">Opening it the first time</h3>
+<p data-nl="De app is niet door Apple gecontroleerd, daarom houdt macOS haar de eerste keer tegen. Sleep de app naar Programma's, open haar en sluit de melding. Ga naar Systeeminstellingen › Privacy en beveiliging en klik op Open toch.">The app has not been checked by Apple, so macOS blocks it the first time. Drag the app to Applications, open it and close the message. Go to System Settings › Privacy &amp; Security and click Open Anyway.</p>
+<p><a href="https://github.com/AchimPieters/SmartHome-releases/blob/main/TERMS.md" data-nl="Gebruiksvoorwaarden">Terms of use</a></p></div></section>
+<section id="start" class="alt"><div class="w narrow"><h2 data-nl="Aan de slag">Getting started</h2><ol><li data-nl="Sluit een ESP32-C6-bord aan met een USB-datakabel.">Connect an ESP32-C6 board with a USB data cable.</li><li data-nl="Kies wat je wilt maken en volg de stappen.">Choose what you want to make and follow the steps.</li><li data-nl="Klik op Flash module en wacht tot de balk vol is.">Click Flash module and wait until the bar is full.</li><li data-nl="Scan de QR-code in je Woning-app.">Scan the QR code in your Home app.</li></ol></div></section>
+<section id="faq"><div class="w narrow"><h2 data-nl="Vragen">Questions</h2><details><summary data-nl="Welke hardware heb ik nodig?">What hardware do I need?</summary><p data-nl="Een ESP32-C6-ontwikkelbord, een USB-datakabel en het relais, de led of de sensor die je wilt gebruiken.">An ESP32-C6 development board, a USB data cable, and the relay, LED or sensor you want to use.</p></details><details><summary data-nl="Heb ik een GitHub-account nodig?">Do I need a GitHub account?</summary><p data-nl="Nee. Alleen voor updates zonder kabel.">No. It is only needed for updates without a cable.</p></details><details><summary data-nl="Zijn de accessoires gecertificeerd?">Are the accessories certified?</summary><p data-nl="Nee. Je telefoon kan waarschuwen voor een niet-gecertificeerd accessoire. Je kunt het toch toevoegen.">No. Your phone may warn about an uncertified accessory. You can add it anyway.</p></details><details><summary data-nl="Mag ik wat ik maak verkopen?">May I sell what I make?</summary><p data-nl="Nee. De firmware die je met Smart Home maakt is voor privégebruik, niet voor commercieel gebruik.">No. Firmware you make with Smart Home is for private use, not for commercial use.</p></details><details><summary data-nl="Ik krijg een nieuwe computer. En dan?">I am switching computers. What then?</summary><p data-nl="Bewaar in de app de back-up van je sleutels en zet die op de nieuwe computer terug.">Save the key backup in the app and restore it on the new computer.</p></details></div></section>
+</main>
+<footer><div class="w"><span>Copyright © <span id="year">2026</span> <a href="https://studiopieters.nl">StudioPieters</a></span><span data-nl="Alle rechten voorbehouden.">All rights reserved.</span></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const texts = [...document.querySelectorAll('[data-nl]')].map((el) => [el, el.textContent, el.dataset.nl]);
+function show(lang) {
+  document.documentElement.lang = lang;
+  texts.forEach(([el, en, nl]) => { el.textContent = lang === 'nl' ? nl : en; });
+  document.querySelectorAll('[data-l]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.l === lang)));
+  try { localStorage.setItem('lang', lang); } catch {}
+}
+document.querySelectorAll('[data-l]').forEach((b) => b.addEventListener('click', () => show(b.dataset.l)));
+let saved; try { saved = localStorage.getItem('lang'); } catch {}
+if (saved === 'nl') show('nl');
+</script>
+</body>
+</html>
