@@ -30,7 +30,13 @@ Studio Pieters collects no data through the app. The app connects to GitHub to c
 
 ### 6. Other parties
 
-The software contains components of others, which have their own licenses. Apple, HomeKit, Matter and GitHub are names of their respective owners. Studio Pieters is not affiliated with or endorsed by them.
+The software contains components of others, which have their own licenses. Apple, Apple Home, HomeKit, HomePod, iPad, iPhone, and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+
+Matter and the Matter logo are trademarks of the Connectivity Standards Alliance. Thread is a trademark of the Thread Group, Inc. Wi-Fi is a trademark of the Wi-Fi Alliance.
+
+GitHub, Google Home, Alexa, ESP32 and Home Assistant are names or trademarks of their respective owners.
+
+Studio Pieters is not affiliated with, endorsed or certified by these companies or organisations. Accessories made with Smart Home are not certified.
 
 ### 7. Law and contact
 
@@ -74,7 +80,13 @@ Studio Pieters verzamelt via de app geen gegevens. De app maakt verbinding met G
 
 ### 6. Andere partijen
 
-De software bevat onderdelen van anderen, met hun eigen licenties. Apple, HomeKit, Matter en GitHub zijn namen van hun eigenaren. Studio Pieters is niet aan hen verbonden en niet door hen goedgekeurd.
+De software bevat onderdelen van anderen, met hun eigen licenties. Apple, Apple Home, HomeKit, HomePod, iPad, iPhone, and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions.
+
+Matter and the Matter logo are trademarks of the Connectivity Standards Alliance. Thread is a trademark of the Thread Group, Inc. Wi-Fi is a trademark of the Wi-Fi Alliance.
+
+GitHub, Google Home, Alexa, ESP32 and Home Assistant are names or trademarks of their respective owners.
+
+Studio Pieters is niet verbonden aan, goedgekeurd of gecertificeerd door deze bedrijven en organisaties. Accessoires die je met Smart Home maakt zijn niet gecertificeerd.
 
 ### 7. Recht en contact
 
